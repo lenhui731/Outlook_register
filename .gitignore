@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# IDE
+.idea/
+
+# Results / output (generated at runtime)
+Results/
+outlook_token.txt
+logged_email.txt
+unlogged_email.txt
+reauth_results.json
+
+# Debug screenshots
+*.png
+
+# Config with secrets (keep template if any)
+config.json
